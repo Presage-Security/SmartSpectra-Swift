@@ -12,8 +12,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SmartSpectra",
-            url: "https://github.com/Presage-Security/SmartSpectra-Swift/releases/download/v3.6.0-rc.2/SmartSpectra.xcframework.zip",
-            checksum: "60aa29699c42768ce162210906b7a4439e2340a9d55d8e99563c1edb93f69ffa"
+            url: "https://github.com/Presage-Security/SmartSpectra-Swift/releases/download/v3.6.0-rc.3/SmartSpectra.xcframework.zip",
+            checksum: "e6db888d146c9a6fc6976a48aed0cf23ca649ba44dff34bb194f8e9201263eb6"
         ),
     ]
 )
